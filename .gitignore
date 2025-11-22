@@ -1,0 +1,6 @@
+node_modules
+videos/*.mp4
+!videos/idle.mp4
+!videos/sample.mp4
+npm-debug.log*
+.DS_Store
